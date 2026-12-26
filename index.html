@@ -1844,6 +1844,13 @@
 @keyframes ult-pulse { 50% { transform: scale(1.09); } }
 @media (prefers-reduced-motion: reduce) { .ult-ready { animation: none; } }
 
+/* Phones: start the home title below the mute button. */
+@media (max-width: 639px) {
+  .home-header {
+    padding-top: 64px;
+  }
+}
+
 .arena-frame {
   position: absolute;
   inset: 0;
@@ -24965,7 +24972,7 @@ Error generating stack: ` + x.message + `
               menuScreen === "home" && /* @__PURE__ */ jsx_runtime2.jsxs(jsx_runtime2.Fragment, {
                 children: [
                   /* @__PURE__ */ jsx_runtime2.jsxs("header", {
-                    className: "halftone -mx-4 px-4 pb-4 pt-8 text-center",
+                    className: "home-header halftone -mx-4 px-4 pb-4 pt-8 text-center",
                     style: { position: "relative" },
                     children: [
                       /* @__PURE__ */ jsx_runtime2.jsx(SoundButton, { style: { position: "absolute", top: 12, right: 16 } }),
